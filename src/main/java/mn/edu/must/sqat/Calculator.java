@@ -30,4 +30,12 @@ public final class Calculator {
         }
         return a / b;
     }
+
+    /** Хоёр тооны харьцааг хувиар илэрхийлнэ; хуваагч тэг бол 0. */
+    public double percentOf(int a, int b) {
+        if (b == 0) {
+            return 0;
+        }
+        return a * 100.0 / b;
+    }
 }
