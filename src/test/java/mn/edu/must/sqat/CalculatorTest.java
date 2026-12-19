@@ -65,6 +65,12 @@ class CalculatorTest {
     }
 
     @Test
+    @DisplayName("divide: сөрөг хуваагчаар хуваах")
+    void divideByNegativeDivisor() {
+        assertEquals(-3, calc.divide(7, -2));
+    }
+
+    @Test
     @DisplayName("divide: тэгийг хуваах")
     void divideZeroByNonzero() {
         assertEquals(0, calc.divide(0, 5));
